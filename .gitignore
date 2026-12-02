@@ -1,0 +1,13 @@
+# Configuração local com credenciais reais
+config.php
+
+# Variáveis de ambiente e logs
+.env
+.env.*
+*.log
+
+# Arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
